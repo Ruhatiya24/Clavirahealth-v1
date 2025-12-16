@@ -1,0 +1,13 @@
+# Robots.txt for CareNext
+# Allow all search engines to index the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location (update with your actual domain)
+Sitemap: https://carenext.com/sitemap.xml
+
+# Optional: Block specific paths if needed
+# Disallow: /admin/
+# Disallow: /api/
+

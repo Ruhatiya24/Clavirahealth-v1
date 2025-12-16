@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * CareNext Global Styles
+ * Optimized for readability and AdSense compliance
+ */
+
+@layer base {
+  /* Better font rendering */
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-stone-50 text-gray-900;
+    font-feature-settings: "kern" 1;
+    font-kerning: normal;
+  }
+
+  /* Improve link accessibility */
+  a {
+    @apply transition-colors duration-200;
+  }
+
+  /* Better focus states for accessibility */
+  a:focus-visible,
+  button:focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary-600 rounded;
+  }
+}
+
+@layer components {
+  /* Medical disclaimer box styling */
+  .disclaimer-box {
+    @apply bg-amber-50 border-l-4 border-amber-500 p-4 rounded-r-lg my-6;
+  }
+
+  /* Ad slot placeholder styling (will be replaced with real ads) */
+  .ad-slot {
+    @apply my-8 flex items-center justify-center bg-gray-100 border border-gray-300 rounded-lg min-h-[250px];
+  }
+
+  .ad-placeholder {
+    @apply text-gray-500 text-sm font-medium uppercase tracking-wider;
+  }
+
+  /* Article content wrapper */
+  .article-content {
+    @apply prose prose-lg max-w-article mx-auto;
+  }
+
+  /* Premium container styling */
+  .container-premium {
+    @apply max-w-content mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Button styles (minimal, for forms) */
+  .btn-primary {
+    @apply bg-primary-800 text-white px-6 py-3 rounded-lg font-medium hover:bg-primary-700 transition-colors duration-200;
+  }
+
+  /* Author card styling */
+  .author-card {
+    @apply bg-white border border-gray-200 rounded-lg p-6 shadow-sm;
+  }
+}
+
+@layer utilities {
+  /* Custom vertical rhythm */
+  .vertical-rhythm > * + * {
+    @apply mt-6;
+  }
+
+  /* Reading width optimization */
+  .reading-width {
+    max-width: 65ch; /* Optimal line length for readability */
+  }
+
+  /* Smooth scroll for anchor links */
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Typography enhancements */
+.article-content h2 {
+  @apply font-serif text-3xl font-semibold text-gray-900 mt-10 mb-4;
+}
+
+.article-content h3 {
+  @apply font-serif text-2xl font-semibold text-gray-800 mt-8 mb-3;
+}
+
+.article-content p {
+  @apply text-lg leading-relaxed text-gray-700 my-5;
+}
+
+.article-content ul,
+.article-content ol {
+  @apply my-5 pl-6 space-y-2;
+}
+
+.article-content li {
+  @apply text-lg text-gray-700;
+}
+
+/* Responsive images within articles */
+.article-content img {
+  @apply rounded-lg shadow-md my-6;
+}
+
+/* Print styles for better readability */
+@media print {
+  .ad-slot,
+  header,
+  footer,
+  nav {
+    display: none !important;
+  }
+
+  body {
+    @apply bg-white;
+  }
+
+  .article-content {
+    max-width: 100% !important;
+  }
+}
+
